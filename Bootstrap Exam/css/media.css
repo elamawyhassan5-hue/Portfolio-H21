@@ -1,0 +1,75 @@
+/* Media queries - load AFTER style.css */
+@media (max-width: 991px) {
+  .navbar .nav-link {
+    padding: 1rem 0;
+    font-weight: 500;
+    color: var(--navy);
+    font-size: 1.1rem;
+  }
+  .navbar .nav-link::before {
+    display: none;
+  }
+  .navbar-collapse {
+    border-top: 1px solid #e5e7eb;
+    margin-top: 0.7rem;
+  }
+}
+@media (max-width: 575px) {
+  .badge-pill::before,
+  .badge-pill::after {
+    width: 50px;
+  }
+}
+@media (max-width: 991px) {
+  .svc-tabs .nav-link {
+    padding: 1rem 1.2rem;
+  }
+  .float-stat {
+    left: 0;
+  }
+}
+@media (max-width: 1199px) {
+  .carousel-control-prev,
+  .carousel-control-next {
+    display: none;
+  }
+}
+@media (max-width: 575px) {
+  .t-author {
+    flex-direction: column;
+    text-align: center;
+  }
+  .t-card {
+    text-align: left;
+  }
+  .t-author {
+    align-items: center;
+  }
+}
+@media (max-width: 575px) {
+  .msg-form {
+    padding: 1.5rem;
+  }
+}
+@media (max-width: 991px) {
+  .f-brand {
+    font-size: 2rem;
+  }
+  .f-social a {
+    width: 56px;
+    height: 56px;
+  }
+  .f-top p {
+    font-size: 1.2rem;
+  }
+}
+@media (max-width: 575px) {
+  .to-top {
+    right: 50%;
+    transform: translateX(50%);
+    bottom: 16px;
+  }
+  .to-top:hover {
+    transform: translateX(50%) translateY(-4px);
+  }
+}
