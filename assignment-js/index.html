@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment 7: JS Challenges</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 700px;
+        margin: 30px auto;
+        padding: 0 16px;
+      }
+      h1 {
+        text-align: center;
+      }
+      #buttons {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 8px;
+      }
+      button {
+        padding: 10px;
+        cursor: pointer;
+        border: 1px solid #333;
+        border-radius: 6px;
+        background: #f4f4f4;
+      }
+      button:hover {
+        background: #ddd;
+      }
+      p {
+        text-align: center;
+        color: #555;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>JavaScript Challenges</h1>
+    <p>Open the Console (F12), then click a challenge to run it.</p>
+    <div id="buttons"></div>
+
+    <script src="script.js"></script>
+    <script>
+      const names = [
+        "Personalized Greeting",
+        "Currency Converter",
+        "Even or Odd",
+        "Time of Day Greeting",
+        "Average Score",
+        "Simple Calculator",
+        "Multiplication Table",
+        "Even Numbers Printer",
+        "Factorial",
+        "Smallest Integer",
+        "Value Swapper",
+        "Movie Access",
+        "Largest Number",
+        "Salary Calculator",
+        "BMI Calculator",
+        "Shopping Cart",
+        "ATM Simulator",
+        "FizzBuzz",
+        "Star Pattern",
+        "Sum of Digits",
+      ];
+      const box = document.getElementById("buttons");
+      names.forEach((n, i) => {
+        const b = document.createElement("button");
+        b.textContent = i + 1 + ". " + n;
+        b.onclick = () => window["q" + (i + 1)]();
+        box.appendChild(b);
+      });
+    </script>
+  </body>
+</html>
