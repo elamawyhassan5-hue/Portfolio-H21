@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- ============ Header ============ -->
+    <header class="app-header">
+      <div class="app-container header-inner">
+        <div class="brand">
+          <div class="brand-logo">
+            <i class="fa-solid fa-utensils"></i>
+          </div>
+          <div>
+            <h1 class="brand-title">What's For Dinner</h1>
+            <p class="brand-sub">Your daily meal inspiration</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button class="icon-link" type="button" aria-label="Saved recipes">
+            <i class="fa-solid fa-bookmark"></i>
+          </button>
+          <button class="icon-link" type="button" aria-label="History">
+            <i class="fa-solid fa-clock-rotate-left"></i>
+          </button>
+          <button class="icon-link" type="button" aria-label="Settings">
+            <i class="fa-solid fa-gear"></i>
+          </button>
+          <div class="avatar" aria-label="Profile">
+            <i class="fa-solid fa-user"></i>
+            <img
+              src="images/avatar.jpg"
+              alt="Profile"
+              onerror="this.remove()"
+            />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ Main ============ -->
+    <main class="app-container main">
+      <article class="recipe-card" id="recipeCard">
+        <!-- الجزء الشمال: الصورة -->
+        <div class="recipe-media">
+          <img id="mealImage" src="" alt="" />
+
+          <div class="rating-pill">
+            <i class="fa-solid fa-star"></i>
+            <strong id="mealRating"></strong>
+            <span id="mealReviews"></span>
+          </div>
+
+          <div class="stats-card">
+            <div class="stat">
+              <i class="fa-solid fa-clock stat-orange"></i>
+              <span class="stat-label">Prep Time</span>
+              <strong id="prepTime"></strong>
+            </div>
+            <div class="stat">
+              <i class="fa-solid fa-fire-burner stat-red"></i>
+              <span class="stat-label">Cook Time</span>
+              <strong id="cookTime"></strong>
+            </div>
+            <div class="stat">
+              <i class="fa-solid fa-users stat-blue"></i>
+              <span class="stat-label">Servings</span>
+              <strong id="servings"></strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- الجزء اليمين: التفاصيل -->
+        <div class="recipe-body">
+          <div class="recipe-head">
+            <div class="badges">
+              <span class="badge-pill" id="mealLevel"></span>
+              <span class="badge-pill badge-cuisine" id="mealCategory"></span>
+            </div>
+
+            <div class="title-row">
+              <h2 class="meal-title" id="mealName"></h2>
+              <div class="title-actions">
+                <button
+                  class="action-btn"
+                  id="bookmarkBtn"
+                  type="button"
+                  aria-label="Save recipe"
+                >
+                  <i class="fa-solid fa-bookmark"></i>
+                </button>
+                <button
+                  class="action-btn"
+                  id="shareBtn"
+                  type="button"
+                  aria-label="Share recipe"
+                >
+                  <i class="fa-solid fa-share-nodes"></i>
+                </button>
+              </div>
+            </div>
+
+            <p class="meal-desc" id="mealDescription"></p>
+          </div>
+
+          <!-- رسالة الوقت الطويل: بتظهر بس لو الوقت الكلي أكتر من 45 دقيقة -->
+          <div class="time-alert d-none" id="timeAlert" role="alert">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <div>
+              <strong>Extended Preparation Time</strong>
+              <p>
+                This recipe requires more than 45 minutes to prepare. Plan
+                accordingly!
+              </p>
+            </div>
+          </div>
+
+          <nav class="recipe-tabs" id="recipeTabs" role="tablist">
+            <button
+              class="tab-btn active"
+              type="button"
+              role="tab"
+              data-tab="ingredients"
+            >
+              <i class="fa-solid fa-list-check"></i><span>Ingredients</span>
+            </button>
+            <button
+              class="tab-btn"
+              type="button"
+              role="tab"
+              data-tab="instructions"
+            >
+              <i class="fa-solid fa-book-open"></i><span>Instructions</span>
+            </button>
+            <button
+              class="tab-btn"
+              type="button"
+              role="tab"
+              data-tab="nutrition"
+            >
+              <i class="fa-solid fa-chart-pie"></i><span>Nutrition</span>
+            </button>
+            <button class="tab-btn" type="button" role="tab" data-tab="tips">
+              <i class="fa-solid fa-lightbulb"></i><span>Chef's Tips</span>
+            </button>
+          </nav>
+
+          <!-- المحتوى بيتملى من الـ JavaScript، وده الـ scroll الداخلي الوحيد -->
+          <div class="tab-panel scroll-area" id="tabPanel"></div>
+
+          <div class="recipe-footer">
+            <button class="btn-next" id="nextBtn" type="button">
+              <i class="fa-solid fa-arrows-rotate"></i>
+              Try Another Recipe
+            </button>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
